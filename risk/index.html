@@ -12234,7 +12234,7 @@ ops · 风控运营 — 关联用户行为、规则命中与业务处理结果�
       createFlows();
       html.setAttribute('data-motion-capable', 'true');
       btn.hidden = false;
-      readerPaused = readStored() !== 'live';
+      readerPaused = false; // Start each visit in motion; keep the manual toggle and reduced-motion preference.
       btn.addEventListener('click', function () { setPaused(!readerPaused); });
       if (motionQuery) {
         if (typeof motionQuery.addEventListener === 'function') motionQuery.addEventListener('change', render);
